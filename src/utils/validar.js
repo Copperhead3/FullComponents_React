@@ -1,5 +1,5 @@
 // Validaciones de formularios (puras, probadas en tests).
-export function validarRut(rut) {
+/*export function validarRut(rut) {
   const limpio = String(rut).replace(/[.\-\s]/g, "").toUpperCase();
   if (!/^\d{7,8}[0-9K]$/.test(limpio)) return false;
   const cuerpo = limpio.slice(0, -1);
@@ -12,6 +12,10 @@ export function validarRut(rut) {
   const resto = 11 - (suma % 11);
   const esperado = resto === 11 ? "0" : resto === 10 ? "K" : String(resto);
   return dv === esperado;
+}*/
+export function validarRut(rut) {
+  if (!rut) return false;
+  return /^\d{7,8}-[0-9kK]$/.test(String(rut).trim());
 }
 
 export const validarEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(e).trim());

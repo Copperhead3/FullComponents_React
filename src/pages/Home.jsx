@@ -13,8 +13,8 @@ const OFERTAS = [
   "/img/ofertas/Gemini_Generated_Image_hcq4xghcq4xghcq4.jpg",
 ];
 const IMG_CATEGORIA = {
-  Procesadores: "/img/categorias/ChatGPT Image 23 sept 2026, 16_55_51.png",
-  "Tarjetas gráficas": "/img/categorias/ChatGPT Image 23 sept 2026, 17_04_50.png",
+  Procesadores: "img/productos/Intel Core i5-14600KF/1831674_picture_1707949175.jpg",
+  "Tarjetas gráficas": "/img/productos/ASUS Dual Radeon RX 7600 EVO OC Edition 8GB GDDR6/2055806_picture_1743427648.webp",
   "Placas madre": "/img/categorias/placa.png",
   "Memorias RAM": "/img/categorias/ram.png",
   Almacenamiento: "/img/categorias/almacenamiento.png",

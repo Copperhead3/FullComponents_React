@@ -57,7 +57,7 @@ export default function Login() {
       <form onSubmit={enviar} noValidate className="row g-3">
         {modo === "registro" && (<>
           {campo("nombre", "Nombre", "text", "col-md-6")}{campo("apellido", "Apellido", "text", "col-md-6")}
-          {campo("rut", "RUT (ej. 12.345.678-5)", "text", "col-md-6")}{campo("telefono", "Teléfono (opcional)", "text", "col-md-6")}
+          {campo("rut", "RUT (ej. 12345678-5)", "text", "col-md-6")}{campo("telefono", "Teléfono (opcional)", "text", "col-md-6")}
         </>)}
         {campo("email", "Correo", "email")}
         {campo("password", "Contraseña", "password")}
